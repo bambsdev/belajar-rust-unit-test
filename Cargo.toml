@@ -1,0 +1,8 @@
+workspace = { members = ["hello"] }
+[package]
+name = "belajar-rust-unit-test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hello = { version = "0.1.0", path = "hello" }
